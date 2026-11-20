@@ -3,7 +3,7 @@
     "id": "icmr_bret",
     "name": "DHR ICMR BRET",
     "category": "Core Science & Engineering",
-    "dateStr": "Registration Open! Check official website for deadline.",
+    "dateStr": "Registration ended! Exam Date / Admit Card to be announced",
     "hasExactDate": false,
     "desc": "Biomedical Research Eligibility Test for DHR-ICMR JRF",
     "goals": [
@@ -13,8 +13,8 @@
     "calDate": "2026-11-20",
     "syllabus_link": "https://aiimsexams.ac.in/landingpage/courses/advertisement/6905044c36116d6a6676a872",
     "syllabus_summary": "Covers General Aptitude and Scientific Reasoning (Section A), General/Interdisciplinary Knowledge (Section B), and Subject Domain Knowledge in Life Sciences, Biomedical Sciences, or Social Sciences (Section C).",
-    "status_code": "LIVE_REGISTRATION_OPEN",
-    "last_checked_date": "2026-11-01"
+    "status_code": "UPCOMING",
+    "last_checked_date": "2026-11-20"
   },
   {
     "id": "iit_jam_bt",
