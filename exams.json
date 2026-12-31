@@ -669,14 +669,14 @@
     ],
     "syllabus_link": "https://www.rrbapply.gov.in/#/auth/landing",
     "syllabus_summary": "Covers General Awareness, Mathematics, and General Intelligence and Reasoning across CBT-1 and CBT-2 for graduate-level railway posts.",
-    "status_code": "LIVE_REGISTRATION_OPEN",
-    "dateStr": "Registration Open! Apply by November 6, 2026",
-    "calDate": "2026-11-06",
-    "hasExactDate": true,
+    "status_code": "UPCOMING",
+    "dateStr": "Recruitment cycle complete. Next notification expected: Late 2026 / Early 2027",
+    "calDate": "2027-02-01",
+    "hasExactDate": false,
     "archive_after": "2026-11-06",
     "next_cycle_text": "Recruitment cycle complete. Next notification expected: Late 2026 / Early 2027",
     "next_cycle_date": "2027-02-01",
-    "last_checked_date": "2026-11-06"
+    "last_checked_date": "2026-12-31"
   },
   {
     "id": "rrb_ntpc_ug",
@@ -689,14 +689,14 @@
     ],
     "syllabus_link": "https://www.rrbapply.gov.in/#/auth/landing",
     "syllabus_summary": "Covers General Awareness, Mathematics, and General Intelligence and Reasoning across CBT-1 and CBT-2 for undergraduate-level railway posts.",
-    "status_code": "LIVE_REGISTRATION_OPEN",
-    "dateStr": "Registration Open! Apply by November 13, 2026",
-    "calDate": "2026-11-13",
+    "status_code": "UPCOMING",
+    "dateStr": "Registration ended! Exam Dates: January 2, 4, 5, 6, 7, 8, 9, and 11, 2027",
+    "calDate": "2027-01-02",
     "hasExactDate": true,
-    "archive_after": "2026-11-13",
-    "next_cycle_text": "CBT 2 complete. Next cycle notification: Expected Nov/Dec 2026",
-    "next_cycle_date": "2026-11-01",
-    "last_checked_date": "2026-10-16"
+    "archive_after": "2027-01-11",
+    "next_cycle_text": "CBT 2 complete. Next cycle notification: Expected Late 2027",
+    "next_cycle_date": "2027-11-01",
+    "last_checked_date": "2026-12-31"
   },
   {
     "id": "ssc_chsl",

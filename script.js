@@ -649,6 +649,79 @@ function renderTab3Exams() {
   const useGateGroup = gateExamsInList.length > 1;  // Only group if 2+ GATE papers
   let gateGroupRendered = false;
 
+  // ── RRB NTPC group detection ──────────────────────────────────────────────
+  const rrbExamsInList = relevantExams
+    .filter(e => e.id.startsWith('rrb_ntpc_'))
+    .sort((a, b) => (a.id === 'rrb_ntpc_ug' ? -1 : b.id === 'rrb_ntpc_ug' ? 1 : 0));
+  const useRrbGroup = rrbExamsInList.length > 1;
+  let rrbGroupRendered = false;
+
+  // Shared helper to build collapsible exam dropdown cards (GATE, RRB NTPC, etc.)
+  const buildExamGroupCard = ({ title, examsList, checkboxClass, getItemLabel }) => {
+    const anyLive = examsList.some(item => isExamActiveLive(item));
+    const subItemsHtml = examsList.map(item => {
+      const elig = evaluateEligibility(item.id);
+      const itemLive = isExamActiveLive(item);
+      const itemLiveBadge = itemLive ? `<span class="live-badge" style="font-size:0.75em;">LIVE<span class="live-indicator"></span></span>` : '';
+      const locked = !elig.eligible;
+      const label = getItemLabel ? getItemLabel(item) : item.name;
+
+      let dateDisplay = item.display_text || item.dateStr || '';
+      if (item.status_code === 'LIVE_ADMIT_CARD' || item.status_code === 'LIVE_CITY_INTIMATION') {
+        dateDisplay = `<span style="background:#0b1c5f;color:white;padding:2px 7px;border-radius:4px;font-size:0.8em;font-weight:bold;">${dateDisplay}</span>`;
+      } else if (item.status_code === 'LIVE_RESULTS') {
+        dateDisplay = `<span style="background:#28a745;color:white;padding:2px 7px;border-radius:4px;font-size:0.8em;font-weight:bold;">${dateDisplay}</span>`;
+      }
+
+      return `
+        <div class="exam-sub-item" style="${locked ? 'opacity:0.5;' : ''}">
+          <div style="display:flex; align-items:center; width:100%; justify-content:space-between; flex-wrap:wrap; gap:6px;">
+            <label style="display:flex; align-items:center; gap:8px; cursor:${locked ? 'not-allowed' : 'pointer'};">
+              <input type="checkbox" class="${checkboxClass}" value="${item.id}" ${locked ? 'disabled' : ''} ${state.selectedExams.includes(item.id) ? 'checked' : ''}>
+              <span class="exam-sub-name" style="font-weight:600;">
+                ${itemLiveBadge} ${label}
+              </span>
+            </label>
+            ${locked ? `<span style="color:#d9534f;font-size:0.75em;">🔒 ${elig.message}</span>` : `<a href="#" onclick="openExamDirectory('${item.name}'); return false;" style="color:#007bff;font-size:0.75em;font-weight:400;text-decoration:underline;">Know more</a>`}
+          </div>
+          <div class="exam-sub-date" style="margin-left:24px;">${dateDisplay}</div>
+        </div>`;
+    }).join('');
+
+    const groupCard = document.createElement('div');
+    groupCard.className = 'exam-group-card';
+    groupCard.style.marginBottom = '6px';
+    groupCard.innerHTML = `
+      <div class="exam-group-header" onclick="this.parentElement.classList.toggle('open')">
+        <div class="exam-group-title">
+          ${title}
+          ${anyLive ? `<span class="live-badge" style="font-size:0.8em;">LIVE<span class="live-indicator"></span></span>` : ''}
+        </div>
+        <span class="exam-group-chevron">▼</span>
+      </div>
+      <div class="exam-group-body">
+        ${subItemsHtml}
+      </div>
+    `;
+
+    groupCard.querySelectorAll(`.${checkboxClass}`).forEach(cb => {
+      cb.addEventListener('change', (e) => {
+        if (e.target.checked) {
+          state.selectedExams.push(e.target.value);
+        } else {
+          state.selectedExams = state.selectedExams.filter(id => id !== e.target.value);
+        }
+        validateTab();
+      });
+    });
+
+    if (anyLive) {
+      liveExams.push(groupCard);
+    } else {
+      otherExams.push(groupCard);
+    }
+  };
+
   relevantExams.forEach(exam => {
     // ── AAI: skip aai_atc standalone ─────────────────────────────────────────
     if (exam.id === 'aai_atc') return;
@@ -708,79 +781,31 @@ function renderTab3Exams() {
     // ── GATE group card (only when 2+ GATE papers in relevant list) ──────────
     if (exam.id.startsWith('gate_') && useGateGroup && !gateGroupRendered) {
       gateGroupRendered = true;
-
-      // Determine group-level live/status — live if any GATE is live
-      const anyGateLive = gateExamsInList.some(g => isExamActiveLive(g));
-      const gateIsLive = anyGateLive;
-      const gateLiveBadge = gateIsLive ? `<span class="live-badge">LIVE<span class="live-indicator"></span></span>` : '';
-
-      // Build sub-items for each GATE paper
-      const gateSubItems = gateExamsInList.map(g => {
-        const gElig = evaluateEligibility(g.id);
-        const gIsLive = isExamActiveLive(g);
-        const gLiveBadge = gIsLive ? `<span class="live-badge" style="font-size:0.75em;">LIVE<span class="live-indicator"></span></span>` : '';
-        const locked = !gElig.eligible;
-
-        let dateDisplay = g.dateStr || '';
-        if (g.status_code === 'LIVE_ADMIT_CARD' || g.status_code === 'LIVE_CITY_INTIMATION') {
-          dateDisplay = `<span style="background:#0b1c5f;color:white;padding:2px 7px;border-radius:4px;font-size:0.8em;font-weight:bold;">${dateDisplay}</span>`;
-        } else if (g.status_code === 'LIVE_RESULTS') {
-          dateDisplay = `<span style="background:#28a745;color:white;padding:2px 7px;border-radius:4px;font-size:0.8em;font-weight:bold;">${dateDisplay}</span>`;
-        }
-
-        return `
-          <div class="exam-sub-item" style="${locked ? 'opacity:0.5;' : ''}">
-            <div style="display:flex; align-items:center; width:100%; justify-content:space-between; flex-wrap:wrap; gap:6px;">
-              <label style="display:flex; align-items:center; gap:8px; cursor:${locked ? 'not-allowed' : 'pointer'};">
-                <input type="checkbox" class="gate-checkbox" value="${g.id}" ${locked ? 'disabled' : ''} ${state.selectedExams.includes(g.id) ? 'checked' : ''}>
-                <span class="exam-sub-name" style="font-weight:600;">
-                  ${gLiveBadge} ${g.name}
-                </span>
-              </label>
-              ${locked ? `<span style="color:#d9534f;font-size:0.75em;">🔒 ${gElig.message}</span>` : `<a href="#" onclick="openExamDirectory('${g.name}'); return false;" style="color:#007bff;font-size:0.75em;font-weight:400;text-decoration:underline;">Know more</a>`}
-            </div>
-            <div class="exam-sub-date" style="margin-left:24px;">${dateDisplay}</div>
-          </div>`;
-      }).join('');
-
-      const gateGroupCard = document.createElement('div');
-      gateGroupCard.className = 'exam-group-card';
-      gateGroupCard.style.marginBottom = '6px';
-      gateGroupCard.innerHTML = `
-        <div class="exam-group-header" onclick="this.parentElement.classList.toggle('open')">
-          <div class="exam-group-title">
-            🎓 GATE
-            ${gateIsLive ? `<span class="live-badge" style="font-size:0.8em;">LIVE<span class="live-indicator"></span></span>` : ''}
-          </div>
-          <span class="exam-group-chevron">▼</span>
-        </div>
-        <div class="exam-group-body">
-          ${gateSubItems}
-        </div>
-      `;
-
-      // Wire up checkboxes inside GATE group
-      gateGroupCard.querySelectorAll('.gate-checkbox').forEach(cb => {
-        cb.addEventListener('change', (e) => {
-          if (e.target.checked) {
-            state.selectedExams.push(e.target.value);
-          } else {
-            state.selectedExams = state.selectedExams.filter(id => id !== e.target.value);
-          }
-          validateTab();
-        });
+      buildExamGroupCard({
+        title: '🎓 GATE',
+        examsList: gateExamsInList,
+        checkboxClass: 'gate-checkbox'
       });
-
-      if (gateIsLive) {
-        liveExams.push(gateGroupCard);
-      } else {
-        otherExams.push(gateGroupCard);
-      }
       return;
     }
 
     // ── Skip remaining GATE papers when group already rendered ────────────────
     if (exam.id.startsWith('gate_') && useGateGroup) return;
+
+    // ── RRB NTPC group card (RRB UG & Graduate) ───────────────────────────────
+    if (exam.id.startsWith('rrb_ntpc_') && useRrbGroup && !rrbGroupRendered) {
+      rrbGroupRendered = true;
+      buildExamGroupCard({
+        title: '🚆 RRB NTPC',
+        examsList: rrbExamsInList,
+        checkboxClass: 'rrb-checkbox',
+        getItemLabel: (item) => (item.id === 'rrb_ntpc_ug' ? 'RRB UG' : 'RRB Graduate')
+      });
+      return;
+    }
+
+    // ── Skip remaining RRB NTPC items when group already rendered ─────────────
+    if (exam.id.startsWith('rrb_ntpc_') && useRrbGroup) return;
 
     // ── Regular exam card ─────────────────────────────────────────────────────
     const eligibility = evaluateEligibility(exam.id);
