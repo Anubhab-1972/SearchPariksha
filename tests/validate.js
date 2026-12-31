@@ -193,6 +193,14 @@ function validateScriptConsistency(validIdsSet) {
       }
     }
   }
+
+  for (const logoMatch of js.matchAll(/['"](assets\/logos\/[^'"]+)['"]/g)) {
+    const relLogo = logoMatch[1];
+    const logoPath = path.join(ROOT, relLogo);
+    if (!fs.existsSync(logoPath) || fs.statSync(logoPath).size === 0) {
+      addError(`Missing or empty logo asset referenced in script.js: "${relLogo}".`);
+    }
+  }
 }
 
 function writeStepSummary(examCount, liveCount) {

@@ -50,6 +50,52 @@ function isExamActiveLive(exam) {
   return false;
 }
 
+// Conducting-body official logo registry (stored locally in assets/logos/)
+const EXAM_LOGOS = {
+  // NTA exams
+  csir: { src: 'assets/logos/nta.png', alt: 'NTA' },
+  ugc: { src: 'assets/logos/nta.png', alt: 'NTA' },
+  gatb: { src: 'assets/logos/nta.png', alt: 'NTA' },
+  // AAI exams
+  aai_je: { src: 'assets/logos/aai.svg', alt: 'AAI' },
+  aai_atc: { src: 'assets/logos/aai.svg', alt: 'AAI' },
+  aai_group: { src: 'assets/logos/aai.svg', alt: 'AAI' },
+  // IIT GATE & JAM
+  gate_group: { src: 'assets/logos/gate.svg', alt: 'GATE' },
+  iit_jam_bt: { src: 'assets/logos/iit_kgp.svg', alt: 'IIT JAM' },
+  // UPSC
+  upsc_cse: { src: 'assets/logos/upsc.png', alt: 'UPSC' },
+  ies: { src: 'assets/logos/upsc.png', alt: 'UPSC' },
+  // SSC
+  ssc: { src: 'assets/logos/ssc.webp', alt: 'SSC' },
+  ssc_chsl: { src: 'assets/logos/ssc.webp', alt: 'SSC' },
+  // RRB
+  rrb_ntpc_grad: { src: 'assets/logos/rrb.png', alt: 'RRB' },
+  rrb_ntpc_ug: { src: 'assets/logos/rrb.png', alt: 'RRB' },
+  rrb_group: { src: 'assets/logos/rrb.png', alt: 'RRB' },
+  // Other conducting bodies
+  barc: { src: 'assets/logos/barc.webp', alt: 'BARC' },
+  tifr: { src: 'assets/logos/tifr.png', alt: 'TIFR' },
+  icmr_bret: { src: 'assets/logos/icmr.svg', alt: 'ICMR' },
+  gpat: { src: 'assets/logos/nbems.png', alt: 'NBEMS' },
+  niper: { src: 'assets/logos/niper.jpg', alt: 'NIPER' },
+  vitmee: { src: 'assets/logos/vit.svg', alt: 'VIT' },
+  sbi_po: { src: 'assets/logos/sbi.svg', alt: 'SBI' },
+  ibps_po: { src: 'assets/logos/ibps.png', alt: 'IBPS' },
+  ibacio: { src: 'assets/logos/mha.svg', alt: 'MHA / IB' },
+  ctet: { src: 'assets/logos/cbse.svg', alt: 'CBSE / CTET' },
+  atma: { src: 'assets/logos/atma.png', alt: 'ATMA' }
+};
+
+function getExamLogoHtml(examId, extraClass = '') {
+  if (!examId) return '';
+  const info = examId.startsWith('gate_')
+    ? { src: 'assets/logos/gate.svg', alt: 'GATE' }
+    : EXAM_LOGOS[examId];
+  if (!info) return '';
+  return `<span class="exam-org-badge ${extraClass}" title="${info.alt}"><img class="exam-org-logo" src="${info.src}" alt="${info.alt} logo" loading="lazy"></span>`;
+}
+
 // Load exam data from exams.json (updated automatically by Gemini AI every week)
 async function loadExamData() {
   try {
@@ -734,10 +780,10 @@ function renderTab3Exams() {
       const jeIsLive = isExamActiveLive(aaiJe);
       const atcIsLive = aaiAtc ? isExamActiveLive(aaiAtc) : false;
       const aaiAnyLive = jeIsLive || atcIsLive;
-      const groupTitle = jeIsLive && atcIsLive ? '👷✈️ AAI JE / ATC'
-        : jeIsLive ? '👷 AAI JE'
-        : atcIsLive ? '✈️ AAI ATC'
-        : '👷✈️ AAI JE / ATC';
+      const groupTitle = jeIsLive && atcIsLive ? 'AAI JE / ATC'
+        : jeIsLive ? 'AAI JE'
+        : atcIsLive ? 'AAI ATC'
+        : 'AAI JE / ATC';
       const jeLiveBadge = jeIsLive ? `<span class="live-badge">LIVE<span class="live-indicator"></span></span>` : '';
       const atcLiveBadge = atcIsLive ? `<span class="live-badge" style="font-size:0.8em;">LIVE<span class="live-indicator"></span></span> ` : '';
       const atcSmartDate = (aaiAtc && aaiAtc.status_code === 'UPCOMING' && new Date() >= new Date('2026-09-01'))
@@ -750,7 +796,8 @@ function renderTab3Exams() {
       groupCard.innerHTML = `
         <div class="exam-group-header" onclick="this.parentElement.classList.toggle('open')">
           <div class="exam-group-title">
-            ${groupTitle}
+            ${getExamLogoHtml('aai_group')}
+            <span>${groupTitle}</span>
             ${aaiAnyLive ? `<span class="live-badge" style="font-size:0.8em;">LIVE<span class="live-indicator"></span></span>` : ''}
           </div>
           <span class="exam-group-chevron">▼</span>
@@ -782,7 +829,7 @@ function renderTab3Exams() {
     if (exam.id.startsWith('gate_') && useGateGroup && !gateGroupRendered) {
       gateGroupRendered = true;
       buildExamGroupCard({
-        title: '🎓 GATE',
+        title: `${getExamLogoHtml('gate_group')}<span>GATE</span>`,
         examsList: gateExamsInList,
         checkboxClass: 'gate-checkbox'
       });
@@ -796,7 +843,7 @@ function renderTab3Exams() {
     if (exam.id.startsWith('rrb_ntpc_') && useRrbGroup && !rrbGroupRendered) {
       rrbGroupRendered = true;
       buildExamGroupCard({
-        title: '🚆 RRB NTPC',
+        title: `${getExamLogoHtml('rrb_group')}<span>RRB NTPC</span>`,
         examsList: rrbExamsInList,
         checkboxClass: 'rrb-checkbox',
         getItemLabel: (item) => (item.id === 'rrb_ntpc_ug' ? 'RRB UG' : 'RRB Graduate')
@@ -821,6 +868,7 @@ function renderTab3Exams() {
       item.innerHTML = `
         <label>
           <input type="checkbox" value="${exam.id}" disabled>
+          ${getExamLogoHtml(exam.id)}
           <span>${exam.name}</span>
         </label>
         <span class="exam-date" style="color:#d9534f; font-weight:bold;">🔒 ${eligibility.message}</span>
@@ -845,6 +893,7 @@ function renderTab3Exams() {
       item.innerHTML = `
         <label>
           <input type="checkbox" value="${exam.id}">
+          ${getExamLogoHtml(exam.id)}
           <span>${exam.name} <a href="#" onclick="openExamDirectory('${exam.name}'); return false;" style="color: #007bff; text-decoration: underline; font-size: 0.8em; margin-left: 8px;">Know about your exam</a></span>
         </label>
         <span class="exam-date">${liveBadge}${displayDate}</span>
@@ -965,8 +1014,9 @@ function renderTab4Catalogue() {
 
       item.innerHTML = `
         <div style="width: 100%;">
-          <div style="font-size: 1.1em; font-weight: 600; color: var(--text-main); margin-bottom: 5px;">
-            ${exam.name} <a href="#" onclick="openExamDirectory('${exam.name}'); return false;" style="color: #007bff; text-decoration: underline; font-size: 0.8em; margin-left: 8px;">Know about your exam</a>
+          <div style="display:flex; align-items:center; gap:8px; flex-wrap:wrap; font-size: 1.1em; font-weight: 600; color: var(--text-main); margin-bottom: 5px;">
+            ${getExamLogoHtml(exam.id)}
+            <span>${exam.name} <a href="#" onclick="openExamDirectory('${exam.name}'); return false;" style="color: #007bff; text-decoration: underline; font-size: 0.8em; margin-left: 8px;">Know about your exam</a></span>
           </div>
           <div style="color: var(--text-muted); font-size: 0.9em; margin-bottom: 5px;">
             ${exam.desc}
@@ -1136,10 +1186,10 @@ function renderExamDirectory(searchTerm = "") {
       const jeIsLive = isExamLive(aaiJe);
       const atcIsLive = aaiAtc ? isExamLive(aaiAtc) : false;
       const aaiAnyLive = jeIsLive || atcIsLive;
-      const groupTitle = jeIsLive && atcIsLive ? '👷✈️ AAI JE / ATC'
-        : jeIsLive ? '👷 AAI JE'
-        : atcIsLive ? '✈️ AAI ATC'
-        : '👷✈️ AAI JE / ATC';
+      const groupTitle = jeIsLive && atcIsLive ? 'AAI JE / ATC'
+        : jeIsLive ? 'AAI JE'
+        : atcIsLive ? 'AAI ATC'
+        : 'AAI JE / ATC';
       const jeLiveBadge = jeIsLive ? `<span class="live-badge">LIVE<span class="live-indicator"></span></span>` : '';
       const atcLiveBadge = atcIsLive ? `<span class="live-badge" style="font-size:0.8em;">LIVE<span class="live-indicator"></span></span> ` : '';
       const atcDate = aaiAtc ? getSmartDate(aaiAtc) : 'Expected Registration: August 2026';
@@ -1149,7 +1199,8 @@ function renderExamDirectory(searchTerm = "") {
       groupCard.innerHTML = `
         <div class="exam-group-header" onclick="this.parentElement.classList.toggle('open')">
           <div class="exam-group-title">
-            ${groupTitle}
+            ${getExamLogoHtml('aai_group')}
+            <span>${groupTitle}</span>
             ${aaiAnyLive ? `<span class="live-badge" style="font-size:0.8em;">LIVE<span class="live-indicator"></span></span>` : ''}
           </div>
           <span class="exam-group-chevron">▼</span>
@@ -1196,8 +1247,9 @@ function renderExamDirectory(searchTerm = "") {
     }
 
     item.innerHTML = `
-      <div style="font-size: 1.1em; font-weight: 600; color: var(--text-main);">
-        ${exam.name}
+      <div style="display:flex; align-items:center; gap:8px; flex-wrap:wrap; font-size: 1.1em; font-weight: 600; color: var(--text-main);">
+        ${getExamLogoHtml(exam.id)}
+        <span>${exam.name}</span>
       </div>
       <div style="color: var(--text-muted); font-size: 0.9em;">
         ${exam.desc}
