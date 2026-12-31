@@ -36,7 +36,7 @@ const ACTIVE_LIVE_STATUSES = new Set([
   'LIVE_ADMIT_CARD',
   'LIVE_CITY_INTIMATION'
 ]);
-const DATE_FIELDS = ['calDate', 'archive_after', 'next_cycle_date', 'last_checked_date'];
+const DATE_FIELDS = ['calDate', 'archive_after', 'next_cycle_date', 'last_checked_date', 'last_captcha_alert'];
 
 const errors = [];
 

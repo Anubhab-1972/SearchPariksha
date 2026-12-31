@@ -1,25 +1,26 @@
-# GitHub Actions Workflow: Auto-Update Exam Dates
-# This runs DAILY at 2:00 AM IST (8:30 PM UTC previous day)
-# and uses Gemini AI to search the internet for the latest exam dates.
+# GitHub Actions Workflow: Auto-Update Exam Dates (Zero-AI Direct Portal Scraper)
+# Runs daily at 12:45 PM IST (07:15 UTC) and checks official exam portals directly.
+# If any portal blocks with a CAPTCHA / verification gate, sends a direct SMTP email alert.
 
 name: Update Exam Dates
 
 on:
   schedule:
-    # 07:15 UTC = 00:15 Pacific = 12:45 PM IST.
-    # Deliberately just after the Gemini free-tier daily quota resets at midnight
-    # Pacific Time, so this runs against a fresh quota instead of an already-spent one.
     - cron: '15 7 * * *'
-    # Safety net ~12 hours later, deliberately still the SAME UTC day: once the main
-    # run has succeeded every exam carries last_checked_date, so this pass makes zero
-    # AI requests. It only does real work on days GitHub skips or the main run fails.
-    - cron: '15 19 * * *'
-  
-  # Also allows manual trigger from GitHub UI
-  workflow_dispatch:
 
-# Never let two updater runs write exams.json at the same time: with a backup run
-# added, a delayed main run could otherwise overlap it and cause a push conflict.
+  workflow_dispatch:
+    inputs:
+      test_email:
+        description: 'Send a test confirmation email if no CAPTCHA blocks occur'
+        required: false
+        default: false
+        type: boolean
+      force_captcha_email:
+        description: 'Bypass 7-day cooldown and send CAPTCHA email now'
+        required: false
+        default: false
+        type: boolean
+
 concurrency:
   group: exam-updater
   cancel-in-progress: false
@@ -29,7 +30,7 @@ jobs:
     runs-on: ubuntu-latest
     permissions:
       contents: write
-    
+
     steps:
       - name: Checkout repository
         uses: actions/checkout@v4
@@ -39,16 +40,32 @@ jobs:
         with:
           python-version: '3.12'
 
+      - name: Set up Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+
       - name: Install dependencies
-        run: pip install google-genai
+        run: pip install requests beautifulsoup4
 
-      - name: Debug - Show installed package versions
-        run: pip show google-genai
-
-      - name: Run exam updater script
+      - name: Run official portal updater
         env:
-          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
-        run: python update_exams.py
+          SMTP_EMAIL: ${{ secrets.SMTP_EMAIL }}
+          SMTP_APP_PASSWORD: ${{ secrets.SMTP_APP_PASSWORD }}
+          INPUT_TEST_EMAIL: ${{ inputs.test_email }}
+          INPUT_FORCE_CAPTCHA_EMAIL: ${{ inputs.force_captcha_email }}
+        run: |
+          ARGS=""
+          if [ "$INPUT_TEST_EMAIL" = "true" ]; then
+            ARGS="$ARGS --test-email"
+          fi
+          if [ "$INPUT_FORCE_CAPTCHA_EMAIL" = "true" ]; then
+            ARGS="$ARGS --force-captcha-email"
+          fi
+          python update_exams.py $ARGS
+
+      - name: Validate updated exams.json
+        run: node tests/validate.js
 
       - name: Commit and push changes
         if: always()

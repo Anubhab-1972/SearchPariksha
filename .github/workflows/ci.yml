@@ -20,8 +20,10 @@ jobs:
         with:
           node-version: '22'
 
-      - name: Check JavaScript syntax
-        run: node --check script.js
+      - name: Check JavaScript & Python syntax
+        run: |
+          node --check script.js
+          python3 -m py_compile update_exams.py portal_scrapers.py mailer.py
 
       - name: Run site data and consistency validation
         run: node tests/validate.js
