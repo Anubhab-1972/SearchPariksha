@@ -14,13 +14,13 @@
     "syllabus_link": "https://aiimsexams.ac.in/landingpage/courses/advertisement/6905044c36116d6a6676a872",
     "syllabus_summary": "Covers General Aptitude and Scientific Reasoning (Section A), General/Interdisciplinary Knowledge (Section B), and Subject Domain Knowledge in Life Sciences, Biomedical Sciences, or Social Sciences (Section C).",
     "status_code": "UPCOMING",
-    "last_checked_date": "2026-11-20"
+    "last_checked_date": "2026-12-31"
   },
   {
     "id": "iit_jam_bt",
     "name": "IIT JAM Biotechnology (BT)",
     "category": "Core Science & Engineering",
-    "dateStr": "Registration ended! Exam Date: February 14, 2027. Admit Card to be announced",
+    "dateStr": "Registration ended! Exam Date: February 14, 2027 (Admit Card to be announced)",
     "hasExactDate": true,
     "desc": "M.Sc / Joint M.Sc-PhD at IITs & IISc (Min 55% in B.Sc/B.Tech with 10+2 Biology/Maths)",
     "goals": [
@@ -30,8 +30,8 @@
     "syllabus_link": "https://jam.iitkgp.ac.in/",
     "syllabus_summary": "Official website to be announced.",
     "status_code": "UPCOMING",
-    "last_checked_date": "2026-11-06",
-    "archive_after": "2026-10-24"
+    "last_checked_date": "2026-12-31",
+    "archive_after": "2027-02-14"
   },
   {
     "id": "gate_ch",
@@ -45,13 +45,13 @@
     "syllabus_link": "https://gate2027.iitm.ac.in/",
     "syllabus_summary": "Covers Engineering Mathematics, Process Calculations, Thermodynamics, Fluid Mechanics, Heat Transfer, Mass Transfer, Chemical Reaction Engineering, Process Control, Plant Design, and Chemical Technology.",
     "status_code": "UPCOMING",
-    "dateStr": "Registration ended! Exam Dates: Feb 6, 7, 13, 14, 2027",
+    "dateStr": "Registration ended! Exam Dates: Feb 6, 7, 13, 14, 20, 21, 2027",
     "calDate": "2027-02-06",
     "hasExactDate": true,
-    "archive_after": "2027-02-14",
+    "archive_after": "2027-02-21",
     "next_cycle_text": "Registration ended! Opens next year (Expected: August 2027)",
     "next_cycle_date": "2027-08-27",
-    "last_checked_date": "2026-11-06"
+    "last_checked_date": "2026-12-31"
   },
   {
     "id": "aai_je",
@@ -68,7 +68,7 @@
     "dateStr": "Registration ended! Opens next year (Expected: October 2027)",
     "archive_after": "2026-10-21",
     "hasExactDate": true,
-    "last_checked_date": "2026-11-06"
+    "last_checked_date": "2026-12-31"
   },
   {
     "id": "aai_atc",
@@ -84,7 +84,7 @@
     "status_code": "UPCOMING",
     "syllabus_summary": "Covers Physics, Mathematics, English, General Intelligence, and Air Traffic Control domain knowledge.",
     "syllabus_link": "https://www.aai.aero/en/careers/recruitment",
-    "last_checked_date": "2026-11-06"
+    "last_checked_date": "2026-12-31"
   },
   {
     "id": "gate_bt",
@@ -98,13 +98,13 @@
     "syllabus_link": "https://gate2027.iitm.ac.in/",
     "syllabus_summary": "Covers Engineering Mathematics, General Biology, Genetics, Cell and Molecular Biology, Fundamentals of Biological Engineering, Bioprocess Engineering, Recombinant DNA Technology, and Bioinformatics.",
     "status_code": "UPCOMING",
-    "dateStr": "Registration ended! Exam Dates: Feb 6, 7, 13, 14, 2027",
+    "dateStr": "Registration ended! Exam Dates: Feb 6, 7, 13, 14, 20, 21, 2027",
     "calDate": "2027-02-06",
     "hasExactDate": true,
-    "archive_after": "2027-02-14",
+    "archive_after": "2027-02-21",
     "next_cycle_text": "Registration ended! Opens next year (Expected: August 2027)",
     "next_cycle_date": "2027-08-27",
-    "last_checked_date": "2026-11-06"
+    "last_checked_date": "2026-12-31"
   },
   {
     "id": "gate_xl",
@@ -118,13 +118,13 @@
     "syllabus_link": "https://gate2027.iitm.ac.in/",
     "syllabus_summary": "Covers Chemistry (Compulsory) along with elective sections in Biochemistry, Botany, Microbiology, Zoology, and Food Technology.",
     "status_code": "UPCOMING",
-    "dateStr": "Registration ended! Exam Dates: Feb 6, 7, 13, 14, 2027",
+    "dateStr": "Registration ended! Exam Dates: Feb 6, 7, 13, 14, 20, 21, 2027",
     "calDate": "2027-02-06",
     "hasExactDate": true,
-    "archive_after": "2027-02-14",
+    "archive_after": "2027-02-21",
     "next_cycle_text": "Registration ended! Opens next year (Expected: August 2027)",
     "next_cycle_date": "2027-08-27",
-    "last_checked_date": "2026-11-06"
+    "last_checked_date": "2026-12-31"
   },
   {
     "id": "gate_ey",
@@ -137,13 +137,13 @@
     "syllabus_link": "https://gate2027.iitm.ac.in/",
     "syllabus_summary": "Covers Ecology, Evolution, Behavioural Ecology, Applied Ecology, Quantitative Ecology, and Evolutionary Genetics.",
     "status_code": "UPCOMING",
-    "dateStr": "Registration ended! Exam Dates: Feb 6, 7, 13, 14, 2027",
+    "dateStr": "Registration ended! Exam Dates: Feb 6, 7, 13, 14, 20, 21, 2027",
     "calDate": "2027-02-06",
     "hasExactDate": true,
-    "archive_after": "2027-02-14",
+    "archive_after": "2027-02-21",
     "next_cycle_text": "Registration ended! Opens next year (Expected: August 2027)",
     "next_cycle_date": "2027-08-27",
-    "last_checked_date": "2026-11-06"
+    "last_checked_date": "2026-12-31"
   },
   {
     "id": "gate_cs",
@@ -157,13 +157,13 @@
     "syllabus_link": "https://gate2027.iitm.ac.in/",
     "syllabus_summary": "Covers Discrete Mathematics, Engineering Mathematics, Digital Logic, Computer Organization, Programming and Data Structures, Algorithms, Theory of Computation, Compiler Design, Operating Systems, Databases, and Computer Networks.",
     "status_code": "UPCOMING",
-    "dateStr": "Registration ended! Exam Dates: Feb 6, 7, 13, 14, 2027",
+    "dateStr": "Registration ended! Exam Dates: Feb 6, 7, 13, 14, 20, 21, 2027",
     "calDate": "2027-02-06",
     "hasExactDate": true,
-    "archive_after": "2027-02-14",
+    "archive_after": "2027-02-21",
     "next_cycle_text": "Registration ended! Opens next year (Expected: August 2027)",
     "next_cycle_date": "2027-08-27",
-    "last_checked_date": "2026-11-06"
+    "last_checked_date": "2026-12-31"
   },
   {
     "id": "gate_da",
@@ -177,13 +177,13 @@
     "syllabus_link": "https://gate2027.iitm.ac.in/",
     "syllabus_summary": "Covers Probability and Statistics, Linear Algebra, Calculus and Optimization, Programming, Data Structures and Algorithms, Database Management and Warehousing, Machine Learning, and Artificial Intelligence.",
     "status_code": "UPCOMING",
-    "dateStr": "Registration ended! Exam Dates: Feb 6, 7, 13, 14, 2027",
+    "dateStr": "Registration ended! Exam Dates: Feb 6, 7, 13, 14, 20, 21, 2027",
     "calDate": "2027-02-06",
     "hasExactDate": true,
-    "archive_after": "2027-02-14",
+    "archive_after": "2027-02-21",
     "next_cycle_text": "Registration ended! Opens next year (Expected: August 2027)",
     "next_cycle_date": "2027-08-27",
-    "last_checked_date": "2026-11-06"
+    "last_checked_date": "2026-12-31"
   },
   {
     "id": "gate_me",
@@ -197,13 +197,13 @@
     "syllabus_link": "https://gate2027.iitm.ac.in/",
     "syllabus_summary": "Covers Engineering Mathematics, Applied Mechanics and Design, Fluid Mechanics and Thermal Sciences, and Materials, Manufacturing and Industrial Engineering.",
     "status_code": "UPCOMING",
-    "dateStr": "Registration ended! Exam Dates: Feb 6, 7, 13, 14, 2027",
+    "dateStr": "Registration ended! Exam Dates: Feb 6, 7, 13, 14, 20, 21, 2027",
     "calDate": "2027-02-06",
     "hasExactDate": true,
-    "archive_after": "2027-02-14",
+    "archive_after": "2027-02-21",
     "next_cycle_text": "Registration ended! Opens next year (Expected: August 2027)",
     "next_cycle_date": "2027-08-27",
-    "last_checked_date": "2026-11-06"
+    "last_checked_date": "2026-12-31"
   },
   {
     "id": "gate_pi",
@@ -217,13 +217,13 @@
     "syllabus_link": "https://gate2027.iitm.ac.in/",
     "syllabus_summary": "Covers Engineering Mathematics, General Engineering, Manufacturing Processes, Quality and Reliability, Operations Research, and Industrial Engineering.",
     "status_code": "UPCOMING",
-    "dateStr": "Registration ended! Exam Dates: Feb 6, 7, 13, 14, 2027",
+    "dateStr": "Registration ended! Exam Dates: Feb 6, 7, 13, 14, 20, 21, 2027",
     "calDate": "2027-02-06",
     "hasExactDate": true,
-    "archive_after": "2027-02-14",
+    "archive_after": "2027-02-21",
     "next_cycle_text": "Registration ended! Opens next year (Expected: August 2027)",
     "next_cycle_date": "2027-08-27",
-    "last_checked_date": "2026-11-06"
+    "last_checked_date": "2026-12-31"
   },
   {
     "id": "gate_xe",
@@ -236,13 +236,13 @@
     "syllabus_link": "https://gate2027.iitm.ac.in/",
     "syllabus_summary": "Covers Engineering Mathematics (Compulsory) and choice of two subjects among Fluid Mechanics, Materials Science, Solid Mechanics, Thermodynamics, Polymer Science, Food Technology, and Atmospheric Sciences.",
     "status_code": "UPCOMING",
-    "dateStr": "Registration ended! Exam Dates: Feb 6, 7, 13, 14, 2027",
+    "dateStr": "Registration ended! Exam Dates: Feb 6, 7, 13, 14, 20, 21, 2027",
     "calDate": "2027-02-06",
     "hasExactDate": true,
-    "archive_after": "2027-02-14",
+    "archive_after": "2027-02-21",
     "next_cycle_text": "Registration ended! Opens next year (Expected: August 2027)",
     "next_cycle_date": "2027-08-27",
-    "last_checked_date": "2026-11-06"
+    "last_checked_date": "2026-12-31"
   },
   {
     "id": "gate_ce",
@@ -256,13 +256,13 @@
     "syllabus_link": "https://gate2027.iitm.ac.in/",
     "syllabus_summary": "Covers Engineering Mathematics, Structural Engineering, Geotechnical Engineering, Water Resources Engineering, Environmental Engineering, Transportation Engineering, and Geomatics Engineering.",
     "status_code": "UPCOMING",
-    "dateStr": "Registration ended! Exam Dates: Feb 6, 7, 13, 14, 2027",
+    "dateStr": "Registration ended! Exam Dates: Feb 6, 7, 13, 14, 20, 21, 2027",
     "calDate": "2027-02-06",
     "hasExactDate": true,
-    "archive_after": "2027-02-14",
+    "archive_after": "2027-02-21",
     "next_cycle_text": "Registration ended! Opens next year (Expected: August 2027)",
     "next_cycle_date": "2027-08-27",
-    "last_checked_date": "2026-11-06"
+    "last_checked_date": "2026-12-31"
   },
   {
     "id": "gate_es",
@@ -276,13 +276,13 @@
     "syllabus_link": "https://gate2027.iitm.ac.in/",
     "syllabus_summary": "Covers Mathematics Foundation, Environmental Chemistry, Environmental Microbiology, Water and Wastewater Engineering, Air Pollution and Control, Solid and Hazardous Waste Management, and Environmental Management.",
     "status_code": "UPCOMING",
-    "dateStr": "Registration ended! Exam Dates: Feb 6, 7, 13, 14, 2027",
+    "dateStr": "Registration ended! Exam Dates: Feb 6, 7, 13, 14, 20, 21, 2027",
     "calDate": "2027-02-06",
     "hasExactDate": true,
-    "archive_after": "2027-02-14",
+    "archive_after": "2027-02-21",
     "next_cycle_text": "Registration ended! Opens next year (Expected: August 2027)",
     "next_cycle_date": "2027-08-27",
-    "last_checked_date": "2026-11-06"
+    "last_checked_date": "2026-12-31"
   },
   {
     "id": "gate_ee",
@@ -296,13 +296,13 @@
     "syllabus_link": "https://gate2027.iitm.ac.in/",
     "syllabus_summary": "Covers Engineering Mathematics, Electric Circuits, Electromagnetic Fields, Signals and Systems, Electrical Machines, Power Systems, Control Systems, Electrical Measurements, Analog and Digital Electronics, and Power Electronics.",
     "status_code": "UPCOMING",
-    "dateStr": "Registration ended! Exam Dates: Feb 6, 7, 13, 14, 2027",
+    "dateStr": "Registration ended! Exam Dates: Feb 6, 7, 13, 14, 20, 21, 2027",
     "calDate": "2027-02-06",
     "hasExactDate": true,
-    "archive_after": "2027-02-14",
+    "archive_after": "2027-02-21",
     "next_cycle_text": "Registration ended! Opens next year (Expected: August 2027)",
     "next_cycle_date": "2027-08-27",
-    "last_checked_date": "2026-11-06"
+    "last_checked_date": "2026-12-31"
   },
   {
     "id": "gate_ec",
@@ -316,13 +316,13 @@
     "syllabus_link": "https://gate2027.iitm.ac.in/",
     "syllabus_summary": "Covers Engineering Mathematics, Networks, Signals and Systems, Electronic Devices, Analog Circuits, Digital Circuits, Control Systems, Communications, and Electromagnetics.",
     "status_code": "UPCOMING",
-    "dateStr": "Registration ended! Exam Dates: Feb 6, 7, 13, 14, 2027",
+    "dateStr": "Registration ended! Exam Dates: Feb 6, 7, 13, 14, 20, 21, 2027",
     "calDate": "2027-02-06",
     "hasExactDate": true,
-    "archive_after": "2027-02-14",
+    "archive_after": "2027-02-21",
     "next_cycle_text": "Registration ended! Opens next year (Expected: August 2027)",
     "next_cycle_date": "2027-08-27",
-    "last_checked_date": "2026-11-06"
+    "last_checked_date": "2026-12-31"
   },
   {
     "id": "gate_in",
@@ -336,13 +336,13 @@
     "syllabus_link": "https://gate2027.iitm.ac.in/",
     "syllabus_summary": "Covers Engineering Mathematics, Electricity and Magnetism, Signals and Systems, Transducers and Optical Instrumentation, Analog and Digital Electronics, Control Systems, Measurements, and Process Control.",
     "status_code": "UPCOMING",
-    "dateStr": "Registration ended! Exam Dates: Feb 6, 7, 13, 14, 2027",
+    "dateStr": "Registration ended! Exam Dates: Feb 6, 7, 13, 14, 20, 21, 2027",
     "calDate": "2027-02-06",
     "hasExactDate": true,
-    "archive_after": "2027-02-14",
+    "archive_after": "2027-02-21",
     "next_cycle_text": "Registration ended! Opens next year (Expected: August 2027)",
     "next_cycle_date": "2027-08-27",
-    "last_checked_date": "2026-11-06"
+    "last_checked_date": "2026-12-31"
   },
   {
     "id": "gate_general",
@@ -355,13 +355,13 @@
       "Not Sure"
     ],
     "status_code": "UPCOMING",
-    "dateStr": "Registration ended! Exam Dates: Feb 6, 7, 13, 14, 2027",
+    "dateStr": "Registration ended! Exam Dates: Feb 6, 7, 13, 14, 20, 21, 2027",
     "calDate": "2027-02-06",
     "hasExactDate": true,
-    "archive_after": "2027-02-14",
+    "archive_after": "2027-02-21",
     "next_cycle_text": "Registration ended! Opens next year (Expected: August 2027)",
     "next_cycle_date": "2027-08-27",
-    "last_checked_date": "2026-11-06"
+    "last_checked_date": "2026-12-31"
   },
   {
     "id": "gate_st",
@@ -375,13 +375,13 @@
     "syllabus_link": "https://gate2027.iitm.ac.in/",
     "syllabus_summary": "Covers Calculus, Matrix Theory, Probability, Standard Distributions, Stochastic Processes, Estimation, Testing of Hypotheses, Non-parametric Tests, Multivariate Analysis, and Regression Analysis.",
     "status_code": "UPCOMING",
-    "dateStr": "Registration ended! Exam Dates: Feb 6, 7, 13, 14, 2027",
+    "dateStr": "Registration ended! Exam Dates: Feb 6, 7, 13, 14, 20, 21, 2027",
     "calDate": "2027-02-06",
     "hasExactDate": true,
-    "archive_after": "2027-02-14",
+    "archive_after": "2027-02-21",
     "next_cycle_text": "Registration ended! Opens next year (Expected: August 2027)",
     "next_cycle_date": "2027-08-27",
-    "last_checked_date": "2026-11-06"
+    "last_checked_date": "2026-12-31"
   },
   {
     "id": "gate_ma",
@@ -394,13 +394,13 @@
     "syllabus_link": "https://gate2027.iitm.ac.in/",
     "syllabus_summary": "Covers Calculus, Linear Algebra, Real Analysis, Complex Analysis, Ordinary and Partial Differential Equations, Algebra, Functional Analysis, Numerical Analysis, Topology, and Linear Programming.",
     "status_code": "UPCOMING",
-    "dateStr": "Registration ended! Exam Dates: Feb 6, 7, 13, 14, 2027",
+    "dateStr": "Registration ended! Exam Dates: Feb 6, 7, 13, 14, 20, 21, 2027",
     "calDate": "2027-02-06",
     "hasExactDate": true,
-    "archive_after": "2027-02-14",
+    "archive_after": "2027-02-21",
     "next_cycle_text": "Registration ended! Opens next year (Expected: August 2027)",
     "next_cycle_date": "2027-08-27",
-    "last_checked_date": "2026-11-06"
+    "last_checked_date": "2026-12-31"
   },
   {
     "id": "gate_ph",
@@ -414,13 +414,13 @@
     "syllabus_link": "https://gate2027.iitm.ac.in/",
     "syllabus_summary": "Covers Mathematical Physics, Classical Mechanics, Electromagnetic Theory, Quantum Mechanics, Thermodynamics and Statistical Physics, Atomic and Molecular Physics, Solid State Physics, Nuclear and Particle Physics, and Electronics.",
     "status_code": "UPCOMING",
-    "dateStr": "Registration ended! Exam Dates: Feb 6, 7, 13, 14, 2027",
+    "dateStr": "Registration ended! Exam Dates: Feb 6, 7, 13, 14, 20, 21, 2027",
     "calDate": "2027-02-06",
     "hasExactDate": true,
-    "archive_after": "2027-02-14",
+    "archive_after": "2027-02-21",
     "next_cycle_text": "Registration ended! Opens next year (Expected: August 2027)",
     "next_cycle_date": "2027-08-27",
-    "last_checked_date": "2026-11-06"
+    "last_checked_date": "2026-12-31"
   },
   {
     "id": "gate_cy",
@@ -434,21 +434,21 @@
     "syllabus_link": "https://gate2027.iitm.ac.in/",
     "syllabus_summary": "Covers Physical Chemistry (Structure, Equilibrium, Kinetics), Inorganic Chemistry (Main group, Transition Metals, Organometallics), and Organic Chemistry (Stereochemistry, Reaction Mechanisms, Synthesis, Biomolecules).",
     "status_code": "UPCOMING",
-    "dateStr": "Registration ended! Exam Dates: Feb 6, 7, 13, 14, 2027",
+    "dateStr": "Registration ended! Exam Dates: Feb 6, 7, 13, 14, 20, 21, 2027",
     "calDate": "2027-02-06",
     "hasExactDate": true,
-    "archive_after": "2027-02-14",
+    "archive_after": "2027-02-21",
     "next_cycle_text": "Registration ended! Opens next year (Expected: August 2027)",
     "next_cycle_date": "2027-08-27",
-    "last_checked_date": "2026-11-06"
+    "last_checked_date": "2026-12-31"
   },
   {
     "id": "csir",
     "name": "CSIR UGC NET",
     "category": "Core Science & Engineering",
-    "dateStr": "Registration Open! Apply by Nov 9, 2026",
-    "hasExactDate": true,
-    "calDate": "2026-11-09",
+    "dateStr": "Registration ended! Opens next cycle (Expected: March 2027)",
+    "hasExactDate": false,
+    "calDate": "2027-03-15",
     "archive_after": "2026-11-09",
     "desc": "JRF, Asst Professor",
     "goals": [
@@ -458,16 +458,16 @@
     ],
     "syllabus_link": "https://csirnet.nta.nic.in",
     "syllabus_summary": "Covers General Aptitude (Part A) and advanced domain knowledge (Part B and C) across Chemical Sciences, Earth Sciences, Life Sciences, Mathematical Sciences, and Physical Sciences.",
-    "status_code": "LIVE_REGISTRATION_OPEN",
+    "status_code": "UPCOMING",
     "next_cycle_text": "Registration ended! Opens next cycle (Expected: March 2027)",
     "next_cycle_date": "2027-03-15",
-    "last_checked_date": "2026-11-06"
+    "last_checked_date": "2026-12-31"
   },
   {
     "id": "ugc",
     "name": "UGC NET",
     "category": "Core Science & Engineering",
-    "dateStr": "Registration ended! Exam Date / Admit Card to be announced",
+    "dateStr": "Registration ended! Opens next cycle (Check official website)",
     "hasExactDate": false,
     "desc": "JRF, Assistant Professor (General)",
     "goals": [
@@ -475,11 +475,11 @@
       "Job",
       "Not Sure"
     ],
-    "calDate": "2026-10-31",
+    "calDate": "2027-03-16",
     "syllabus_link": "https://ugcnet.nta.nic.in",
     "syllabus_summary": "Covers Paper 1 (General Paper on Teaching and Research Aptitude, Reasoning, ICT, Higher Education System) and Paper 2 (Elective subject-specific postgraduate discipline).",
     "status_code": "UPCOMING",
-    "last_checked_date": "2026-11-06",
+    "last_checked_date": "2026-12-31",
     "archive_after": "2026-10-31"
   },
   {
@@ -497,7 +497,7 @@
     "syllabus_link": "https://vit.ac.in",
     "syllabus_summary": "Covers discipline-specific core engineering or computer application subjects for M.Tech/MCA admissions alongside English Communication Skills.",
     "status_code": "UPCOMING",
-    "last_checked_date": "2026-11-06",
+    "last_checked_date": "2026-12-31",
     "archive_after": "2026-04-12"
   },
   {
@@ -515,7 +515,7 @@
     "syllabus_link": "https://upsc.gov.in",
     "syllabus_summary": "Covers General Studies and Engineering Aptitude (Stage-I Paper 1) and core engineering discipline subjects (Civil, Mechanical, Electrical, or Electronics and Telecommunication) for Prelims and Mains.",
     "status_code": "UPCOMING",
-    "last_checked_date": "2026-11-06"
+    "last_checked_date": "2026-12-31"
   },
   {
     "id": "tifr",
@@ -535,7 +535,7 @@
     "status_code": "UPCOMING",
     "next_cycle_text": "Registration ended! Opens next year (Expected: September 2027)",
     "next_cycle_date": "2027-09-26",
-    "last_checked_date": "2026-11-06"
+    "last_checked_date": "2026-12-31"
   },
   {
     "id": "gatb",
@@ -569,7 +569,8 @@
     "syllabus_link": "https://natboard.edu.in",
     "syllabus_summary": "Covers core B.Pharm subjects including Pharmaceutics, Pharmaceutical Chemistry, Pharmacognosy, Pharmacology, and allied pharmaceutical science disciplines.",
     "status_code": "UPCOMING",
-    "last_checked_date": "2026-10-24"
+    "last_checked_date": "2026-12-31",
+    "last_captcha_alert": "2026-12-31"
   },
   {
     "id": "niper",
@@ -591,17 +592,18 @@
     "id": "barc",
     "name": "BARC OCES/DGFS",
     "category": "Core Science & Engineering",
-    "dateStr": "Registration starts December 22, 2026",
+    "dateStr": "Registration Open! Apply by January 12, 2027",
     "hasExactDate": true,
     "desc": "Scientific Officer at BARC (Min 60% in B.Tech/B.Sc/M.Sc, Max Age: 26)",
     "goals": [
       "Job"
     ],
-    "calDate": "2026-12-22",
+    "calDate": "2027-01-12",
     "syllabus_link": "https://www.barcocesexam.in/",
     "syllabus_summary": "Covers core engineering or science subject knowledge at the graduate/postgraduate level corresponding to the candidate's specific discipline.",
-    "status_code": "UPCOMING",
-    "last_checked_date": "2026-11-06"
+    "status_code": "LIVE_REGISTRATION_OPEN",
+    "last_checked_date": "2026-12-31",
+    "archive_after": "2027-01-12"
   },
   {
     "id": "upsc_cse",
@@ -618,7 +620,7 @@
     "syllabus_link": "https://upsc.gov.in",
     "syllabus_summary": "Covers General Studies (Prelims and Mains Papers I-IV), CSAT Paper II, Essay, and optional subject discipline alongside qualifying language papers.",
     "status_code": "UPCOMING",
-    "last_checked_date": "2026-11-06"
+    "last_checked_date": "2026-12-31"
   },
   {
     "id": "sbi_po",
@@ -656,7 +658,7 @@
     "dateStr": "Registration ended! Opens next year (Expected: July 2027)",
     "archive_after": "2026-08-23",
     "hasExactDate": true,
-    "last_checked_date": "2026-11-06"
+    "last_checked_date": "2026-12-31"
   },
   {
     "id": "rrb_ntpc_grad",
@@ -730,7 +732,7 @@
     "syllabus_link": "https://mha.gov.in",
     "syllabus_summary": "Covers Current Affairs, General Studies, Numerical Aptitude, Reasoning and Logical Aptitude, and English Language in Tier 1, plus Essay Writing and Comprehension in Tier 2.",
     "status_code": "UPCOMING",
-    "last_checked_date": "2026-11-06"
+    "last_checked_date": "2026-12-31"
   },
   {
     "id": "ssc",
@@ -764,22 +766,23 @@
     "syllabus_link": "https://ctet.nic.in",
     "syllabus_summary": "Covers Child Development and Pedagogy, Language I, Language II, Mathematics, Environmental Studies (Paper I) and Science and Mathematics or Social Studies (Paper II).",
     "status_code": "UPCOMING",
-    "last_checked_date": "2026-11-05"
+    "last_checked_date": "2026-12-31"
   },
   {
     "id": "atma",
     "name": "ATMA (AIMS Test for Management Admissions)",
     "category": "Management & MBA",
-    "dateStr": "Expected Registration: December 2026",
+    "dateStr": "Registration Open! Apply by February 10, 2027 (Exam: February 21, 2027)",
     "hasExactDate": true,
     "desc": "National level MBA/PGDM entrance exam",
     "goals": [
       "Higher Studies"
     ],
-    "status_code": "UPCOMING",
+    "status_code": "LIVE_REGISTRATION_OPEN",
     "syllabus_link": "https://www.atmaaims.com",
     "syllabus_summary": "Covers Analytical Reasoning Skills, Verbal Skills, and Quantitative Skills divided across six timed sections.",
-    "last_checked_date": "2026-11-05",
-    "calDate": "2026-12-20"
+    "last_checked_date": "2026-12-31",
+    "calDate": "2027-02-10",
+    "archive_after": "2027-02-10"
   }
 ]
