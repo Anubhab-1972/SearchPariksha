@@ -50,48 +50,22 @@ function isExamActiveLive(exam) {
   return false;
 }
 
-// Conducting-body official logo registry (stored locally in assets/logos/)
-const EXAM_LOGOS = {
-  // NTA exams
-  csir: { src: 'assets/logos/nta.png', alt: 'NTA' },
-  ugc: { src: 'assets/logos/nta.png', alt: 'NTA' },
-  gatb: { src: 'assets/logos/nta.png', alt: 'NTA' },
-  // AAI exams
-  aai_je: { src: 'assets/logos/aai.svg', alt: 'AAI' },
-  aai_atc: { src: 'assets/logos/aai.svg', alt: 'AAI' },
+// Group header logos (individual exam logos are read from exams.json)
+const GROUP_LOGOS = {
   aai_group: { src: 'assets/logos/aai.svg', alt: 'AAI' },
-  // IIT GATE & JAM
   gate_group: { src: 'assets/logos/gate.svg', alt: 'GATE' },
-  iit_jam_bt: { src: 'assets/logos/iit_kgp.svg', alt: 'IIT JAM' },
-  // UPSC
-  upsc_cse: { src: 'assets/logos/upsc.png', alt: 'UPSC' },
-  ies: { src: 'assets/logos/upsc.png', alt: 'UPSC' },
-  // SSC
-  ssc: { src: 'assets/logos/ssc.webp', alt: 'SSC' },
-  ssc_chsl: { src: 'assets/logos/ssc.webp', alt: 'SSC' },
-  // RRB
-  rrb_ntpc_grad: { src: 'assets/logos/rrb.png', alt: 'RRB' },
-  rrb_ntpc_ug: { src: 'assets/logos/rrb.png', alt: 'RRB' },
-  rrb_group: { src: 'assets/logos/rrb.png', alt: 'RRB' },
-  // Other conducting bodies
-  barc: { src: 'assets/logos/barc.webp', alt: 'BARC' },
-  tifr: { src: 'assets/logos/tifr.png', alt: 'TIFR' },
-  icmr_bret: { src: 'assets/logos/icmr.svg', alt: 'ICMR' },
-  gpat: { src: 'assets/logos/nbems.png', alt: 'NBEMS' },
-  niper: { src: 'assets/logos/niper.jpg', alt: 'NIPER' },
-  vitmee: { src: 'assets/logos/vit.svg', alt: 'VIT' },
-  sbi_po: { src: 'assets/logos/sbi.svg', alt: 'SBI' },
-  ibps_po: { src: 'assets/logos/ibps.png', alt: 'IBPS' },
-  ibacio: { src: 'assets/logos/mha.svg', alt: 'MHA / IB' },
-  ctet: { src: 'assets/logos/cbse.svg', alt: 'CBSE / CTET' },
-  atma: { src: 'assets/logos/atma.png', alt: 'ATMA' }
+  rrb_group: { src: 'assets/logos/rrb.png', alt: 'RRB' }
 };
 
 function getExamLogoHtml(examId, extraClass = '') {
   if (!examId) return '';
-  const info = examId.startsWith('gate_')
-    ? { src: 'assets/logos/gate.svg', alt: 'GATE' }
-    : EXAM_LOGOS[examId];
+  let info = GROUP_LOGOS[examId];
+  if (!info) {
+    const exam = masterExamsDatabase.find(e => e.id === examId);
+    if (exam && exam.logo) {
+      info = { src: exam.logo, alt: exam.org || exam.name };
+    }
+  }
   if (!info) return '';
   return `<span class="exam-org-badge ${extraClass}" title="${info.alt}"><img class="exam-org-logo" src="${info.src}" alt="${info.alt} logo" loading="lazy"></span>`;
 }
@@ -470,127 +444,17 @@ function validateTab() {
   btnNext.disabled = !isValid;
 }
 
-// Complex Filtering Logic based on Branch & Course
+// Data-driven filtering based on each exam's "eligible" config in exams.json
 function getRelevantExams() {
   const branch = state.branch;
-  const isEngineering = state.course === 'B.Tech' || state.course === 'B.E' || state.course === 'M.Tech';
-  const isScience = state.course === 'B.Sc' || state.course === 'M.Sc';
-  const isArtsComm = state.course === 'B.A' || state.course === 'B.Com' || state.course === 'M.A' || state.course === 'B.Ed';
-  
-  // Generic Govt/Banking Exams applicable to almost everyone
-  const govtExams = ['upsc_cse', 'ssc', 'sbi_po', 'ibps_po', 'rrb_ntpc_grad', 'rrb_ntpc_ug', 'ibacio'];
-  const basicGovtExams = ['ssc_chsl', 'rrb_ntpc_ug', 'ssc'];
-  
-  let validIds = [];
-
-  // Pharmacy
-  if (state.course === 'B.Pharm' || state.course === 'M.Pharm') {
-    validIds = ['gpat', 'niper', 'gate_bt', 'icmr_bret', ...govtExams];
-  }
-  // Biotech & Life Sciences
-  else if (branch === 'Biotechnology' || branch === 'Botany' || branch === 'Zoology' || branch === 'Biotechnology / Life Sciences') {
-    validIds = ['iit_jam_bt', 'gate_bt', 'gate_xl', 'gate_ey', 'csir', 'vitmee', 'tifr', 'gatb', 'gpat', 'niper', 'barc', 'icmr_bret', ...govtExams];
-  }
-  // Marine Biotechnology
-  else if (branch === 'Marine Biotechnology') {
-    validIds = ['gate_bt', 'gate_xl', 'gate_ey', 'gate_es', 'csir', 'tifr', 'gatb', 'icmr_bret', 'barc', ...govtExams];
-  }
-  // Geology / Earth Sciences
-  else if (branch === 'Geology / Earth Sciences') {
-    validIds = ['csir', 'barc', ...govtExams];
-  }
-  // Computer Science & IT
-  else if (branch === 'Computer Science / IT') {
-    validIds = ['gate_cs', 'gate_da', 'vitmee', 'tifr', 'barc', ...govtExams]; 
-  }
-  // Civil Engineering
-  else if (branch === 'Civil Engineering') {
-    validIds = ['gate_ce', 'gate_es', 'ies', 'vitmee', 'barc', ...govtExams];
-  }
-  // Mechanical Engineering
-  else if (branch === 'Mechanical Engineering') {
-    validIds = ['gate_me', 'gate_pi', 'gate_xe', 'ies', 'vitmee', 'barc', ...govtExams];
-  }
-  // Electrical Engineering
-  else if (branch === 'Electrical Engineering') {
-    validIds = ['gate_ee', 'gate_in', 'ies', 'vitmee', 'barc', ...govtExams];
-  }
-  // Electronics & Communication
-  else if (branch === 'Electronics & Communication') {
-    validIds = ['gate_ec', 'gate_in', 'ies', 'vitmee', 'barc', ...govtExams];
-  }
-  // Chemical Engineering
-  else if (branch === 'Chemical Engineering') {
-    validIds = ['gate_ch', 'gate_cy', 'gate_xe', 'ies', 'vitmee', 'barc', ...govtExams];
-  }
-  // Polymer Science
-  else if (branch === 'Polymer Science') {
-    validIds = ['gate_xe', 'gate_ch', 'barc', 'aai_je', 'aai_atc', ...govtExams];
-  }
-  // Statistics
-  else if (branch === 'Statistics') {
-    validIds = ['gate_st', 'gate_ma', 'csir', ...govtExams];
-  }
-  // Mathematics
-  else if (branch === 'Mathematics') {
-    validIds = ['gate_ma', 'gate_st', 'csir', 'tifr', ...govtExams];
-  }
-  // Physics
-  else if (branch === 'Physics') {
-    validIds = ['gate_ph', 'gate_in', 'csir', 'tifr', 'barc', ...govtExams];
-  }
-  // Chemistry
-  else if (branch === 'Chemistry') {
-    validIds = ['gate_cy', 'gate_ch', 'gate_ph', 'csir', 'tifr', 'barc', ...govtExams];
-  }
-  // Commerce Branches
-  else if (['Accounting & Finance', 'Banking & Insurance', 'Taxation', 'General Commerce'].includes(branch)) {
-    validIds = ['ugc', 'sbi_po', 'ibps_po', 'rrb_ntpc_grad', 'rrb_ntpc_ug', 'ssc', 'upsc_cse', 'ibacio', 'ctet'];
-  }
-  // Management & Analytics
-  else if (['Business Analytics', 'Human Resource Management'].includes(branch)) {
-    validIds = ['ugc', 'sbi_po', 'ibps_po', 'ssc', 'upsc_cse', 'ctet'];
-  }
-  // Arts Branches
-  else if (['Economics', 'History', 'Political Science', 'Psychology', 'Sociology', 'English', 'General Arts'].includes(branch)) {
-    validIds = ['ugc', 'upsc_cse', 'ssc', 'ssc_chsl', 'sbi_po', 'ibps_po', 'rrb_ntpc_grad', 'rrb_ntpc_ug', 'ibacio', 'ctet'];
-  }
-  // Design
-  else if (['Product Design', 'Visual Communication', 'Interaction Design', 'Animation', 'General Design'].includes(branch)) {
-    validIds = ['ugc', ...basicGovtExams];
-  }
-  // Generic Engineering Fallback
-  else if (isEngineering) {
-    validIds = ['gate_general', 'ies', 'vitmee', 'barc', ...govtExams];
-  }
-  // Generic Science Fallback
-  else if (isScience) {
-    validIds = ['csir', 'tifr', 'vitmee', 'barc', ...govtExams, 'ctet'];
-  }
-  // Arts, Commerce, Education, General Degrees
-  else if (isArtsComm) {
-    validIds = ['ugc', ...govtExams, 'ssc_chsl', 'ctet'];
-  }
-  // Ultimate Fallback
-  else {
-    validIds = ['ugc', ...govtExams, ...basicGovtExams, 'ctet'];
-  }
-
-  // Remove duplicates just in case
-  validIds = [...new Set(validIds)];
-
-  // Add AAI Junior Executive for eligible candidates
-  // Eligibility: Any B.E/B.Tech, MBA, Law, OR B.Sc with Physics/Maths
-  if (isEngineering || 
-      state.course === 'MBA' || 
-      state.course === 'LLB' || 
-      state.course === 'LL.M' || 
-      (isScience && ['Physics', 'Mathematics', 'Statistics', 'Computer Science / IT'].includes(branch))) {
-    validIds.push('aai_je');
-    validIds.push('aai_atc');
-  }
-
-  const filteredExams = masterExamsDatabase.filter(exam => validIds.includes(exam.id));
+  const filteredExams = masterExamsDatabase.filter(exam => {
+    const el = exam.eligible;
+    if (!el) return false;
+    if (el.all) return true;
+    const courseMatch = Array.isArray(el.courses) && state.course && el.courses.includes(state.course);
+    const branchMatch = Array.isArray(el.branches) && branch && el.branches.includes(branch);
+    return courseMatch || branchMatch;
+  });
   
   // Sort chronologically: Upcoming exams first, Past exams sent to the bottom
   const today = new Date();

@@ -14,7 +14,22 @@
     "syllabus_link": "https://aiimsexams.ac.in/landingpage/courses/advertisement/6905044c36116d6a6676a872",
     "syllabus_summary": "Covers General Aptitude and Scientific Reasoning (Section A), General/Interdisciplinary Knowledge (Section B), and Subject Domain Knowledge in Life Sciences, Biomedical Sciences, or Social Sciences (Section C).",
     "status_code": "UPCOMING",
-    "last_checked_date": "2026-12-31"
+    "last_checked_date": "2026-12-31",
+    "org": "ICMR",
+    "logo": "assets/logos/icmr.svg",
+    "eligible": {
+      "courses": [
+        "B.Pharm",
+        "M.Pharm"
+      ],
+      "branches": [
+        "Biotechnology",
+        "Botany",
+        "Zoology",
+        "Biotechnology / Life Sciences",
+        "Marine Biotechnology"
+      ]
+    }
   },
   {
     "id": "iit_jam_bt",
@@ -31,7 +46,17 @@
     "syllabus_summary": "Official website to be announced.",
     "status_code": "UPCOMING",
     "last_checked_date": "2026-12-31",
-    "archive_after": "2027-02-14"
+    "archive_after": "2027-02-14",
+    "org": "IIT JAM",
+    "logo": "assets/logos/iit_kgp.svg",
+    "eligible": {
+      "branches": [
+        "Biotechnology",
+        "Botany",
+        "Zoology",
+        "Biotechnology / Life Sciences"
+      ]
+    }
   },
   {
     "id": "gate_ch",
@@ -51,7 +76,16 @@
     "archive_after": "2027-02-21",
     "next_cycle_text": "Registration ended! Opens next year (Expected: August 2027)",
     "next_cycle_date": "2027-08-27",
-    "last_checked_date": "2026-12-31"
+    "last_checked_date": "2026-12-31",
+    "org": "GATE",
+    "logo": "assets/logos/gate.svg",
+    "eligible": {
+      "branches": [
+        "Chemical Engineering",
+        "Polymer Science",
+        "Chemistry"
+      ]
+    }
   },
   {
     "id": "aai_je",
@@ -68,7 +102,26 @@
     "dateStr": "Registration ended! Opens next year (Expected: October 2027)",
     "archive_after": "2026-10-21",
     "hasExactDate": true,
-    "last_checked_date": "2026-12-31"
+    "last_checked_date": "2026-12-31",
+    "org": "AAI",
+    "logo": "assets/logos/aai.svg",
+    "eligible": {
+      "courses": [
+        "B.Tech",
+        "B.E",
+        "M.Tech",
+        "MBA",
+        "LLB",
+        "LL.M"
+      ],
+      "branches": [
+        "Polymer Science",
+        "Physics",
+        "Mathematics",
+        "Statistics",
+        "Computer Science / IT"
+      ]
+    }
   },
   {
     "id": "aai_atc",
@@ -84,7 +137,26 @@
     "status_code": "UPCOMING",
     "syllabus_summary": "Covers Physics, Mathematics, English, General Intelligence, and Air Traffic Control domain knowledge.",
     "syllabus_link": "https://www.aai.aero/en/careers/recruitment",
-    "last_checked_date": "2026-12-31"
+    "last_checked_date": "2026-12-31",
+    "org": "AAI",
+    "logo": "assets/logos/aai.svg",
+    "eligible": {
+      "courses": [
+        "B.Tech",
+        "B.E",
+        "M.Tech",
+        "MBA",
+        "LLB",
+        "LL.M"
+      ],
+      "branches": [
+        "Polymer Science",
+        "Physics",
+        "Mathematics",
+        "Statistics",
+        "Computer Science / IT"
+      ]
+    }
   },
   {
     "id": "gate_bt",
@@ -104,7 +176,22 @@
     "archive_after": "2027-02-21",
     "next_cycle_text": "Registration ended! Opens next year (Expected: August 2027)",
     "next_cycle_date": "2027-08-27",
-    "last_checked_date": "2026-12-31"
+    "last_checked_date": "2026-12-31",
+    "org": "GATE",
+    "logo": "assets/logos/gate.svg",
+    "eligible": {
+      "courses": [
+        "B.Pharm",
+        "M.Pharm"
+      ],
+      "branches": [
+        "Biotechnology",
+        "Botany",
+        "Zoology",
+        "Biotechnology / Life Sciences",
+        "Marine Biotechnology"
+      ]
+    }
   },
   {
     "id": "gate_xl",
@@ -124,7 +211,18 @@
     "archive_after": "2027-02-21",
     "next_cycle_text": "Registration ended! Opens next year (Expected: August 2027)",
     "next_cycle_date": "2027-08-27",
-    "last_checked_date": "2026-12-31"
+    "last_checked_date": "2026-12-31",
+    "org": "GATE",
+    "logo": "assets/logos/gate.svg",
+    "eligible": {
+      "branches": [
+        "Biotechnology",
+        "Botany",
+        "Zoology",
+        "Biotechnology / Life Sciences",
+        "Marine Biotechnology"
+      ]
+    }
   },
   {
     "id": "gate_ey",
@@ -143,7 +241,18 @@
     "archive_after": "2027-02-21",
     "next_cycle_text": "Registration ended! Opens next year (Expected: August 2027)",
     "next_cycle_date": "2027-08-27",
-    "last_checked_date": "2026-12-31"
+    "last_checked_date": "2026-12-31",
+    "org": "GATE",
+    "logo": "assets/logos/gate.svg",
+    "eligible": {
+      "branches": [
+        "Biotechnology",
+        "Botany",
+        "Zoology",
+        "Biotechnology / Life Sciences",
+        "Marine Biotechnology"
+      ]
+    }
   },
   {
     "id": "gate_cs",
@@ -163,7 +272,14 @@
     "archive_after": "2027-02-21",
     "next_cycle_text": "Registration ended! Opens next year (Expected: August 2027)",
     "next_cycle_date": "2027-08-27",
-    "last_checked_date": "2026-12-31"
+    "last_checked_date": "2026-12-31",
+    "org": "GATE",
+    "logo": "assets/logos/gate.svg",
+    "eligible": {
+      "branches": [
+        "Computer Science / IT"
+      ]
+    }
   },
   {
     "id": "gate_da",
@@ -183,7 +299,14 @@
     "archive_after": "2027-02-21",
     "next_cycle_text": "Registration ended! Opens next year (Expected: August 2027)",
     "next_cycle_date": "2027-08-27",
-    "last_checked_date": "2026-12-31"
+    "last_checked_date": "2026-12-31",
+    "org": "GATE",
+    "logo": "assets/logos/gate.svg",
+    "eligible": {
+      "branches": [
+        "Computer Science / IT"
+      ]
+    }
   },
   {
     "id": "gate_me",
@@ -203,7 +326,14 @@
     "archive_after": "2027-02-21",
     "next_cycle_text": "Registration ended! Opens next year (Expected: August 2027)",
     "next_cycle_date": "2027-08-27",
-    "last_checked_date": "2026-12-31"
+    "last_checked_date": "2026-12-31",
+    "org": "GATE",
+    "logo": "assets/logos/gate.svg",
+    "eligible": {
+      "branches": [
+        "Mechanical Engineering"
+      ]
+    }
   },
   {
     "id": "gate_pi",
@@ -223,7 +353,14 @@
     "archive_after": "2027-02-21",
     "next_cycle_text": "Registration ended! Opens next year (Expected: August 2027)",
     "next_cycle_date": "2027-08-27",
-    "last_checked_date": "2026-12-31"
+    "last_checked_date": "2026-12-31",
+    "org": "GATE",
+    "logo": "assets/logos/gate.svg",
+    "eligible": {
+      "branches": [
+        "Mechanical Engineering"
+      ]
+    }
   },
   {
     "id": "gate_xe",
@@ -242,7 +379,16 @@
     "archive_after": "2027-02-21",
     "next_cycle_text": "Registration ended! Opens next year (Expected: August 2027)",
     "next_cycle_date": "2027-08-27",
-    "last_checked_date": "2026-12-31"
+    "last_checked_date": "2026-12-31",
+    "org": "GATE",
+    "logo": "assets/logos/gate.svg",
+    "eligible": {
+      "branches": [
+        "Mechanical Engineering",
+        "Chemical Engineering",
+        "Polymer Science"
+      ]
+    }
   },
   {
     "id": "gate_ce",
@@ -262,7 +408,14 @@
     "archive_after": "2027-02-21",
     "next_cycle_text": "Registration ended! Opens next year (Expected: August 2027)",
     "next_cycle_date": "2027-08-27",
-    "last_checked_date": "2026-12-31"
+    "last_checked_date": "2026-12-31",
+    "org": "GATE",
+    "logo": "assets/logos/gate.svg",
+    "eligible": {
+      "branches": [
+        "Civil Engineering"
+      ]
+    }
   },
   {
     "id": "gate_es",
@@ -282,7 +435,15 @@
     "archive_after": "2027-02-21",
     "next_cycle_text": "Registration ended! Opens next year (Expected: August 2027)",
     "next_cycle_date": "2027-08-27",
-    "last_checked_date": "2026-12-31"
+    "last_checked_date": "2026-12-31",
+    "org": "GATE",
+    "logo": "assets/logos/gate.svg",
+    "eligible": {
+      "branches": [
+        "Marine Biotechnology",
+        "Civil Engineering"
+      ]
+    }
   },
   {
     "id": "gate_ee",
@@ -302,7 +463,14 @@
     "archive_after": "2027-02-21",
     "next_cycle_text": "Registration ended! Opens next year (Expected: August 2027)",
     "next_cycle_date": "2027-08-27",
-    "last_checked_date": "2026-12-31"
+    "last_checked_date": "2026-12-31",
+    "org": "GATE",
+    "logo": "assets/logos/gate.svg",
+    "eligible": {
+      "branches": [
+        "Electrical Engineering"
+      ]
+    }
   },
   {
     "id": "gate_ec",
@@ -322,7 +490,14 @@
     "archive_after": "2027-02-21",
     "next_cycle_text": "Registration ended! Opens next year (Expected: August 2027)",
     "next_cycle_date": "2027-08-27",
-    "last_checked_date": "2026-12-31"
+    "last_checked_date": "2026-12-31",
+    "org": "GATE",
+    "logo": "assets/logos/gate.svg",
+    "eligible": {
+      "branches": [
+        "Electronics & Communication"
+      ]
+    }
   },
   {
     "id": "gate_in",
@@ -342,7 +517,16 @@
     "archive_after": "2027-02-21",
     "next_cycle_text": "Registration ended! Opens next year (Expected: August 2027)",
     "next_cycle_date": "2027-08-27",
-    "last_checked_date": "2026-12-31"
+    "last_checked_date": "2026-12-31",
+    "org": "GATE",
+    "logo": "assets/logos/gate.svg",
+    "eligible": {
+      "branches": [
+        "Electrical Engineering",
+        "Electronics & Communication",
+        "Physics"
+      ]
+    }
   },
   {
     "id": "gate_general",
@@ -361,7 +545,16 @@
     "archive_after": "2027-02-21",
     "next_cycle_text": "Registration ended! Opens next year (Expected: August 2027)",
     "next_cycle_date": "2027-08-27",
-    "last_checked_date": "2026-12-31"
+    "last_checked_date": "2026-12-31",
+    "org": "GATE",
+    "logo": "assets/logos/gate.svg",
+    "eligible": {
+      "courses": [
+        "B.Tech",
+        "B.E",
+        "M.Tech"
+      ]
+    }
   },
   {
     "id": "gate_st",
@@ -381,7 +574,15 @@
     "archive_after": "2027-02-21",
     "next_cycle_text": "Registration ended! Opens next year (Expected: August 2027)",
     "next_cycle_date": "2027-08-27",
-    "last_checked_date": "2026-12-31"
+    "last_checked_date": "2026-12-31",
+    "org": "GATE",
+    "logo": "assets/logos/gate.svg",
+    "eligible": {
+      "branches": [
+        "Statistics",
+        "Mathematics"
+      ]
+    }
   },
   {
     "id": "gate_ma",
@@ -400,7 +601,15 @@
     "archive_after": "2027-02-21",
     "next_cycle_text": "Registration ended! Opens next year (Expected: August 2027)",
     "next_cycle_date": "2027-08-27",
-    "last_checked_date": "2026-12-31"
+    "last_checked_date": "2026-12-31",
+    "org": "GATE",
+    "logo": "assets/logos/gate.svg",
+    "eligible": {
+      "branches": [
+        "Statistics",
+        "Mathematics"
+      ]
+    }
   },
   {
     "id": "gate_ph",
@@ -420,7 +629,15 @@
     "archive_after": "2027-02-21",
     "next_cycle_text": "Registration ended! Opens next year (Expected: August 2027)",
     "next_cycle_date": "2027-08-27",
-    "last_checked_date": "2026-12-31"
+    "last_checked_date": "2026-12-31",
+    "org": "GATE",
+    "logo": "assets/logos/gate.svg",
+    "eligible": {
+      "branches": [
+        "Physics",
+        "Chemistry"
+      ]
+    }
   },
   {
     "id": "gate_cy",
@@ -440,7 +657,15 @@
     "archive_after": "2027-02-21",
     "next_cycle_text": "Registration ended! Opens next year (Expected: August 2027)",
     "next_cycle_date": "2027-08-27",
-    "last_checked_date": "2026-12-31"
+    "last_checked_date": "2026-12-31",
+    "org": "GATE",
+    "logo": "assets/logos/gate.svg",
+    "eligible": {
+      "branches": [
+        "Chemical Engineering",
+        "Chemistry"
+      ]
+    }
   },
   {
     "id": "csir",
@@ -461,7 +686,27 @@
     "status_code": "UPCOMING",
     "next_cycle_text": "Registration ended! Opens next cycle (Expected: March 2027)",
     "next_cycle_date": "2027-03-15",
-    "last_checked_date": "2026-12-31"
+    "last_checked_date": "2026-12-31",
+    "org": "NTA",
+    "logo": "assets/logos/nta.png",
+    "eligible": {
+      "courses": [
+        "B.Sc",
+        "M.Sc"
+      ],
+      "branches": [
+        "Biotechnology",
+        "Botany",
+        "Zoology",
+        "Biotechnology / Life Sciences",
+        "Marine Biotechnology",
+        "Geology / Earth Sciences",
+        "Statistics",
+        "Mathematics",
+        "Physics",
+        "Chemistry"
+      ]
+    }
   },
   {
     "id": "ugc",
@@ -480,7 +725,37 @@
     "syllabus_summary": "Covers Paper 1 (General Paper on Teaching and Research Aptitude, Reasoning, ICT, Higher Education System) and Paper 2 (Elective subject-specific postgraduate discipline).",
     "status_code": "UPCOMING",
     "last_checked_date": "2026-12-31",
-    "archive_after": "2026-10-31"
+    "archive_after": "2026-10-31",
+    "org": "NTA",
+    "logo": "assets/logos/nta.png",
+    "eligible": {
+      "courses": [
+        "B.A",
+        "B.Com",
+        "M.A",
+        "B.Ed"
+      ],
+      "branches": [
+        "Accounting & Finance",
+        "Banking & Insurance",
+        "Taxation",
+        "General Commerce",
+        "Business Analytics",
+        "Human Resource Management",
+        "Economics",
+        "History",
+        "Political Science",
+        "Psychology",
+        "Sociology",
+        "English",
+        "General Arts",
+        "Product Design",
+        "Visual Communication",
+        "Interaction Design",
+        "Animation",
+        "General Design"
+      ]
+    }
   },
   {
     "id": "vitmee",
@@ -498,7 +773,30 @@
     "syllabus_summary": "Covers discipline-specific core engineering or computer application subjects for M.Tech/MCA admissions alongside English Communication Skills.",
     "status_code": "UPCOMING",
     "last_checked_date": "2026-12-31",
-    "archive_after": "2026-04-12"
+    "archive_after": "2026-04-12",
+    "org": "VIT",
+    "logo": "assets/logos/vit.svg",
+    "eligible": {
+      "courses": [
+        "B.Tech",
+        "B.E",
+        "M.Tech",
+        "B.Sc",
+        "M.Sc"
+      ],
+      "branches": [
+        "Biotechnology",
+        "Botany",
+        "Zoology",
+        "Biotechnology / Life Sciences",
+        "Computer Science / IT",
+        "Civil Engineering",
+        "Mechanical Engineering",
+        "Electrical Engineering",
+        "Electronics & Communication",
+        "Chemical Engineering"
+      ]
+    }
   },
   {
     "id": "ies",
@@ -515,7 +813,23 @@
     "syllabus_link": "https://upsc.gov.in",
     "syllabus_summary": "Covers General Studies and Engineering Aptitude (Stage-I Paper 1) and core engineering discipline subjects (Civil, Mechanical, Electrical, or Electronics and Telecommunication) for Prelims and Mains.",
     "status_code": "UPCOMING",
-    "last_checked_date": "2026-12-31"
+    "last_checked_date": "2026-12-31",
+    "org": "UPSC",
+    "logo": "assets/logos/upsc.png",
+    "eligible": {
+      "courses": [
+        "B.Tech",
+        "B.E",
+        "M.Tech"
+      ],
+      "branches": [
+        "Civil Engineering",
+        "Mechanical Engineering",
+        "Electrical Engineering",
+        "Electronics & Communication",
+        "Chemical Engineering"
+      ]
+    }
   },
   {
     "id": "tifr",
@@ -535,7 +849,26 @@
     "status_code": "UPCOMING",
     "next_cycle_text": "Registration ended! Opens next year (Expected: September 2027)",
     "next_cycle_date": "2027-09-26",
-    "last_checked_date": "2026-12-31"
+    "last_checked_date": "2026-12-31",
+    "org": "TIFR",
+    "logo": "assets/logos/tifr.png",
+    "eligible": {
+      "courses": [
+        "B.Sc",
+        "M.Sc"
+      ],
+      "branches": [
+        "Biotechnology",
+        "Botany",
+        "Zoology",
+        "Biotechnology / Life Sciences",
+        "Marine Biotechnology",
+        "Computer Science / IT",
+        "Mathematics",
+        "Physics",
+        "Chemistry"
+      ]
+    }
   },
   {
     "id": "gatb",
@@ -552,7 +885,18 @@
     "syllabus_link": "https://dbt.nic.in",
     "syllabus_summary": "Covers 10+2 level Physics, Chemistry, Mathematics, and Biology (Section A) and Bachelor's level Basic Biology, Life Sciences, Biotechnology, and allied areas (Section B).",
     "status_code": "UPCOMING",
-    "last_checked_date": "2026-11-06"
+    "last_checked_date": "2026-11-06",
+    "org": "NTA",
+    "logo": "assets/logos/nta.png",
+    "eligible": {
+      "branches": [
+        "Biotechnology",
+        "Botany",
+        "Zoology",
+        "Biotechnology / Life Sciences",
+        "Marine Biotechnology"
+      ]
+    }
   },
   {
     "id": "gpat",
@@ -570,7 +914,21 @@
     "syllabus_summary": "Covers core B.Pharm subjects including Pharmaceutics, Pharmaceutical Chemistry, Pharmacognosy, Pharmacology, and allied pharmaceutical science disciplines.",
     "status_code": "UPCOMING",
     "last_checked_date": "2026-12-31",
-    "last_captcha_alert": "2026-12-31"
+    "last_captcha_alert": "2026-12-31",
+    "org": "NBEMS",
+    "logo": "assets/logos/nbems.png",
+    "eligible": {
+      "courses": [
+        "B.Pharm",
+        "M.Pharm"
+      ],
+      "branches": [
+        "Biotechnology",
+        "Botany",
+        "Zoology",
+        "Biotechnology / Life Sciences"
+      ]
+    }
   },
   {
     "id": "niper",
@@ -586,7 +944,21 @@
     "syllabus_link": "https://niperraipur.ac.in",
     "syllabus_summary": "Covers B.Pharm core curriculum including Pharmaceutics, Pharmaceutical Analysis, Pharmacology and Toxicology, Medicinal Chemistry, and Natural Products alongside General Aptitude.",
     "status_code": "UPCOMING",
-    "last_checked_date": "2026-11-06"
+    "last_checked_date": "2026-11-06",
+    "org": "NIPER",
+    "logo": "assets/logos/niper.jpg",
+    "eligible": {
+      "courses": [
+        "B.Pharm",
+        "M.Pharm"
+      ],
+      "branches": [
+        "Biotechnology",
+        "Botany",
+        "Zoology",
+        "Biotechnology / Life Sciences"
+      ]
+    }
   },
   {
     "id": "barc",
@@ -603,7 +975,35 @@
     "syllabus_summary": "Covers core engineering or science subject knowledge at the graduate/postgraduate level corresponding to the candidate's specific discipline.",
     "status_code": "LIVE_REGISTRATION_OPEN",
     "last_checked_date": "2026-12-31",
-    "archive_after": "2027-01-12"
+    "archive_after": "2027-01-12",
+    "org": "BARC",
+    "logo": "assets/logos/barc.webp",
+    "eligible": {
+      "courses": [
+        "B.Tech",
+        "B.E",
+        "M.Tech",
+        "B.Sc",
+        "M.Sc"
+      ],
+      "branches": [
+        "Biotechnology",
+        "Botany",
+        "Zoology",
+        "Biotechnology / Life Sciences",
+        "Marine Biotechnology",
+        "Geology / Earth Sciences",
+        "Computer Science / IT",
+        "Civil Engineering",
+        "Mechanical Engineering",
+        "Electrical Engineering",
+        "Electronics & Communication",
+        "Chemical Engineering",
+        "Polymer Science",
+        "Physics",
+        "Chemistry"
+      ]
+    }
   },
   {
     "id": "upsc_cse",
@@ -620,7 +1020,12 @@
     "syllabus_link": "https://upsc.gov.in",
     "syllabus_summary": "Covers General Studies (Prelims and Mains Papers I-IV), CSAT Paper II, Essay, and optional subject discipline alongside qualifying language papers.",
     "status_code": "UPCOMING",
-    "last_checked_date": "2026-12-31"
+    "last_checked_date": "2026-12-31",
+    "org": "UPSC",
+    "logo": "assets/logos/upsc.png",
+    "eligible": {
+      "all": true
+    }
   },
   {
     "id": "sbi_po",
@@ -638,7 +1043,12 @@
     "dateStr": "Registration ended! Opens next year (Expected: June 2027)",
     "calDate": "2027-06-01",
     "check_from_month": 5,
-    "last_checked_date": "2026-11-06"
+    "last_checked_date": "2026-11-06",
+    "org": "SBI",
+    "logo": "assets/logos/sbi.svg",
+    "eligible": {
+      "all": true
+    }
   },
   {
     "id": "ibps_po",
@@ -658,7 +1068,12 @@
     "dateStr": "Registration ended! Opens next year (Expected: July 2027)",
     "archive_after": "2026-08-23",
     "hasExactDate": true,
-    "last_checked_date": "2026-12-31"
+    "last_checked_date": "2026-12-31",
+    "org": "IBPS",
+    "logo": "assets/logos/ibps.png",
+    "eligible": {
+      "all": true
+    }
   },
   {
     "id": "rrb_ntpc_grad",
@@ -678,7 +1093,12 @@
     "archive_after": "2026-11-06",
     "next_cycle_text": "Recruitment cycle complete. Next notification expected: Late 2026 / Early 2027",
     "next_cycle_date": "2027-02-01",
-    "last_checked_date": "2026-12-31"
+    "last_checked_date": "2026-12-31",
+    "org": "RRB",
+    "logo": "assets/logos/rrb.png",
+    "eligible": {
+      "all": true
+    }
   },
   {
     "id": "rrb_ntpc_ug",
@@ -698,7 +1118,12 @@
     "archive_after": "2027-01-11",
     "next_cycle_text": "CBT 2 complete. Next cycle notification: Expected Late 2027",
     "next_cycle_date": "2027-11-01",
-    "last_checked_date": "2026-12-31"
+    "last_checked_date": "2026-12-31",
+    "org": "RRB",
+    "logo": "assets/logos/rrb.png",
+    "eligible": {
+      "all": true
+    }
   },
   {
     "id": "ssc_chsl",
@@ -715,7 +1140,30 @@
     "syllabus_link": "https://ssc.gov.in/",
     "syllabus_summary": "Covers General Intelligence, English Language, Quantitative Aptitude, and General Awareness across Tier 1 and Tier 2 for 10+2 posts.",
     "status_code": "UPCOMING",
-    "last_checked_date": "2026-11-06"
+    "last_checked_date": "2026-11-06",
+    "org": "SSC",
+    "logo": "assets/logos/ssc.webp",
+    "eligible": {
+      "courses": [
+        "B.A",
+        "M.A",
+        "B.Ed"
+      ],
+      "branches": [
+        "Economics",
+        "History",
+        "Political Science",
+        "Psychology",
+        "Sociology",
+        "English",
+        "General Arts",
+        "Product Design",
+        "Visual Communication",
+        "Interaction Design",
+        "Animation",
+        "General Design"
+      ]
+    }
   },
   {
     "id": "ibacio",
@@ -732,7 +1180,12 @@
     "syllabus_link": "https://mha.gov.in",
     "syllabus_summary": "Covers Current Affairs, General Studies, Numerical Aptitude, Reasoning and Logical Aptitude, and English Language in Tier 1, plus Essay Writing and Comprehension in Tier 2.",
     "status_code": "UPCOMING",
-    "last_checked_date": "2026-12-31"
+    "last_checked_date": "2026-12-31",
+    "org": "MHA / IB",
+    "logo": "assets/logos/mha.svg",
+    "eligible": {
+      "all": true
+    }
   },
   {
     "id": "ssc",
@@ -750,7 +1203,12 @@
     "syllabus_link": "https://ssc.gov.in/",
     "syllabus_summary": "Covers General Intelligence and Reasoning, General Awareness, Quantitative Aptitude, and English Comprehension across Tier 1 and Tier 2 for graduate-level posts.",
     "status_code": "UPCOMING",
-    "last_checked_date": "2026-11-06"
+    "last_checked_date": "2026-11-06",
+    "org": "SSC",
+    "logo": "assets/logos/ssc.webp",
+    "eligible": {
+      "all": true
+    }
   },
   {
     "id": "ctet",
@@ -766,7 +1224,34 @@
     "syllabus_link": "https://ctet.nic.in",
     "syllabus_summary": "Covers Child Development and Pedagogy, Language I, Language II, Mathematics, Environmental Studies (Paper I) and Science and Mathematics or Social Studies (Paper II).",
     "status_code": "UPCOMING",
-    "last_checked_date": "2026-12-31"
+    "last_checked_date": "2026-12-31",
+    "org": "CBSE / CTET",
+    "logo": "assets/logos/cbse.svg",
+    "eligible": {
+      "courses": [
+        "B.Sc",
+        "M.Sc",
+        "B.A",
+        "B.Com",
+        "M.A",
+        "B.Ed"
+      ],
+      "branches": [
+        "Accounting & Finance",
+        "Banking & Insurance",
+        "Taxation",
+        "General Commerce",
+        "Business Analytics",
+        "Human Resource Management",
+        "Economics",
+        "History",
+        "Political Science",
+        "Psychology",
+        "Sociology",
+        "English",
+        "General Arts"
+      ]
+    }
   },
   {
     "id": "atma",
@@ -783,6 +1268,13 @@
     "syllabus_summary": "Covers Analytical Reasoning Skills, Verbal Skills, and Quantitative Skills divided across six timed sections.",
     "last_checked_date": "2026-12-31",
     "calDate": "2027-02-10",
-    "archive_after": "2027-02-10"
+    "archive_after": "2027-02-10",
+    "org": "ATMA",
+    "logo": "assets/logos/atma.png",
+    "eligible": {
+      "courses": [
+        "MBA"
+      ]
+    }
   }
 ]

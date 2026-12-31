@@ -114,6 +114,27 @@ function validateExamsJson() {
       addError(`Exam "${label}" must have a non-empty "goals" array.`);
     }
 
+    if (typeof exam.logo === 'string' && exam.logo.trim() !== '') {
+      const logoPath = path.join(ROOT, exam.logo);
+      if (!fs.existsSync(logoPath) || fs.statSync(logoPath).size === 0) {
+        addError(`Exam "${label}" references missing or empty logo: "${exam.logo}".`);
+      }
+    }
+
+    if (exam.eligible !== undefined) {
+      const el = exam.eligible;
+      const validEligible =
+        el &&
+        typeof el === 'object' &&
+        !Array.isArray(el) &&
+        (el.all === true ||
+          (Array.isArray(el.courses) && el.courses.length > 0) ||
+          (Array.isArray(el.branches) && el.branches.length > 0));
+      if (!validEligible) {
+        addError(`Exam "${label}" has invalid "eligible" config (expected all:true, courses[], or branches[]).`);
+      }
+    }
+
     if (exam.status_code !== undefined && !ALLOWED_STATUS_CODES.has(exam.status_code)) {
       addError(`Exam "${label}" has invalid status_code: "${exam.status_code}".`);
     }
